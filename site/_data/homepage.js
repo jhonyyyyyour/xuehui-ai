@@ -51,7 +51,7 @@ module.exports = {
     {
       date: "3月30日",
       category: "更新",
-      text: "首页视觉升级：新增正派青年AIGC品牌标识，统一站点风格",
+      text: "首页视觉升级：新增学会AI品牌标识，统一站点风格",
       url: "#brand-panel"
     },
     {

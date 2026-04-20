@@ -1,9 +1,9 @@
 module.exports = {
-  title: "AI Education Training",
-  description: "Static training site build foundation for GitHub Pages.",
+  title: "学会AI",
+  description: "从入门到实战的 AI 学习网站。",
   buildOutput: "docs",
   legacySource: "public",
-  brandName: "正派青年AI教育培训",
+  brandName: "学会AI",
   homeUrl: "index.html",
   homeHint: "点击进入首页",
   searchShortcut: "⌘K"
